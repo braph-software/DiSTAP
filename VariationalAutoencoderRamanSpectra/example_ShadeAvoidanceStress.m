@@ -26,7 +26,7 @@ fprintf('Memorizing all dataset targets (may take a few minutes) ...%s', newline
 d_sp.memorize('TARGETS');
 fprintf('Finished memorizing all dataset targets.%s', newline);
 
-%% Choose the Number of Epochs by Cross-Validation
+%% Estimate the Number of Epochs by Cross-Validation
 % all spectra of an acquisition (leaf location, label row 4) are kept in the same fold, as in train_vae.m
 nncv = NNVariationalAutoencoderMLP_CV( ...
     'D', {d_sp}, ...

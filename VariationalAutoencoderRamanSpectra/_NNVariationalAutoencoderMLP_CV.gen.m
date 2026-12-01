@@ -1,5 +1,5 @@
 %% ¡header!
-NNVariationalAutoencoderMLP_CV < NNCrossValidation (nncv, cross-validation for MLP variational autoencoders) uses k-fold cross-validation to choose the number of training epochs of a multilayer-perceptron variational autoencoder.
+NNVariationalAutoencoderMLP_CV < NNCrossValidation (nncv, cross-validation for MLP variational autoencoders) uses k-fold cross-validation to estimate the number of training epochs required by a multilayer-perceptron variational autoencoder.
 
 %%% ¡description!
 A cross-validation for multilayer-perceptron variational autoencoders (NNVariationalAutoencoderMLP_CV) decides how many epochs a variational autoencoder (NNVariationalAutoencoderMLP) should be trained for.
@@ -10,7 +10,7 @@ A cross-validation for multilayer-perceptron variational autoencoders (NNVariati
  - the plateau onset is the first epoch after which the smoothed validation loss improves by less than RATE_THRESHOLD per epoch for PATIENCE consecutive epochs;
  - the overfitting onset is the first epoch after which the gap between validation and training loss grows by more than GAP_THRESHOLD (as a fraction of the training loss) above its lowest value so far, for PATIENCE consecutive epochs.
  The per-fold plateau and overfitting onsets (PLATEAU_EPOCH_FOLDS, OVERFIT_EPOCH_FOLDS) are reported as a consistency check, but they do not decide SELECTED_EPOCH.
- The fold models are only used to choose the epoch number; the final model is then trained on the whole dataset for SELECTED_EPOCH epochs.
+ The fold models are only used to estimate the number of epochs; the final model is then trained on the whole dataset for SELECTED_EPOCH epochs.
  To check that the selected epoch is a good choice, at every epoch each fold model also encodes all spectra and the separation of the labels in its latent space is scored with the silhouette (SILHOUETTE_CHECK),
  separately for each group (by default, the stresses of each species, see SILHOUETTE_GROUP_ROW and SILHOUETTE_LABEL_ROW).
  PLOT_EPOCH_SELECTION shows, around the selected epoch, the plateau of the loss, the overfitting check and the silhouette,

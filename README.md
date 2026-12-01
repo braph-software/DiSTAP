@@ -73,7 +73,7 @@ Because the VAE starts from random weights and the cross-validation folds are dr
 Each example script:
 
 1. loads the Raman spectra of its study, keeps 600–1750 cm⁻¹, divides them by 100 and takes the first derivative;
-2. chooses the number of training epochs by 5-fold cross-validation: the spectra of one leaf location stay in one fold, and training stops where the validation loss levels off, before overfitting starts;
+2. estimates, by 5-fold cross-validation, the number of training epochs required: the spectra of one leaf location stay in one fold, and training stops where the validation loss levels off, before overfitting starts;
 3. trains the DIVA model on all spectra of the study for that number of epochs;
 4. makes the figures and the peak analysis.
 
@@ -144,7 +144,7 @@ braph2distap
 </p>
 
 > 
-> **Landing GUI** This figure shows the landing graphical user interface (GUI) after running ``braph2distap``. The landing GUI provides four ready-to-use pipelines for processing and analysing Raman spectra. In particular, the fourth pipeline—**DiSTAP DIVA Pipeline Raman Spectra Variational Autoencoder with Multilayer Perceptron**—is the same DIVA pipeline used for all four studies in the accompanying manuscript (Patil et al.). After opening the pipeline, users can walk through the full workflow step by step, including the cross-validation step that chooses the number of training epochs.
+> **Landing GUI** This figure shows the landing graphical user interface (GUI) after running ``braph2distap``. The landing GUI provides four ready-to-use pipelines for processing and analysing Raman spectra. In particular, the fourth pipeline—**DiSTAP DIVA Pipeline Raman Spectra Variational Autoencoder with Multilayer Perceptron**—is the same DIVA pipeline used for all four studies in the accompanying manuscript (Patil et al.). After opening the pipeline, users can walk through the full workflow step by step, including the cross-validation step that estimates the number of training epochs required.
 > 
 
 2. Run the example scripts

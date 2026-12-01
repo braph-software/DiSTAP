@@ -5,7 +5,7 @@
 %  decodes representative spectra to identify peaks that drive differences between stresses
 % The connectivity data can be derived from imaging modalities like diffusion weighted imaging (DWI).
 % 1. It loads Raman spectra and labels (species, stress, location); It then applies optional preprocessing (first derivative; scaling).
-% 2. It chooses the number of training epochs by 5-fold cross-validation, keeping all spectra of a leaf location in the same fold.
+% 2. It estimates, by 5-fold cross-validation, the number of training epochs required, keeping all spectra of a leaf location in the same fold.
 % 3. It trains a variational autoencoder on all spectra for the selected number of epochs.
 % 4. It Export per-species × per-location latent representations (z1/z2) aligned with the stress sequence for plotting, decode spectra per condition.
 
@@ -16,7 +16,7 @@
 dproc = NNDatasetProcess_RamanSpectra().get('GET_DIR'); % Load Raman Spectra Data from B2 Files % Raman Spectra Dataset Processor
 
 %% Number of Epochs
-nncv = NNVariationalAutoencoderMLP_CV('D', {dproc.get('D')}, 'KFOLDS', 5, 'NEURONS_PER_LAYER', [64], 'EPOCHS', 500, 'BATCH', 40, 'DIRECTORY_FIG', [fileparts(which('NNDatasetProcess_RamanSpectra')) filesep 'study_LightStress'], 'FILE_PREFIX', 'LightStress'); % Choose the Number of Epochs % Variational Autoencoder Cross-Validation
+nncv = NNVariationalAutoencoderMLP_CV('D', {dproc.get('D')}, 'KFOLDS', 5, 'NEURONS_PER_LAYER', [64], 'EPOCHS', 500, 'BATCH', 40, 'DIRECTORY_FIG', [fileparts(which('NNDatasetProcess_RamanSpectra')) filesep 'study_LightStress'], 'FILE_PREFIX', 'LightStress'); % Estimate the Number of Epochs % Variational Autoencoder Cross-Validation
 
 %% Variational Autoencoder
 nnvae = NNVariationalAutoencoderMLP('D', dproc.get('D'), 'NEURONS_PER_LAYER', [64], 'EPOCHS', nncv.get('SELECTED_EPOCH'), 'BATCH', 40); % Train a Variational Autoencoder % Variational Autoencoder Training
