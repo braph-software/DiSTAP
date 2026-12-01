@@ -3,7 +3,8 @@
 [![BRAPH 2](https://img.shields.io/badge/Bluesky-BRAPH%202-blue?style=social&logo=bluesky&url=https%3A%2F%2Fbraph2software.bsky.social)](https://braph2software.bsky.social)
 [![BRAPH 2](https://img.shields.io/twitter/url?label=BRAPH%202&style=social&url=https%3A%2F%2Ftwitter.com%2Fbraph2software)](https://twitter.com/braph2software)
 [![cite us](https://img.shields.io/badge/DOI-10.1371%2Fjournal.pone.0178798-blue)](https://doi.org/10.1371/journal.pone.0178798)
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/yu-wei-c/DiSTAP)](https://github.com/yu-wei-c/DiSTAP/releases)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/braph-software/DiSTAP)](https://github.com/braph-software/DiSTAP/releases)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24731816.svg)](https://doi.org/10.5281/zenodo.24731816)
 [![arXiv](https://img.shields.io/badge/arXiv-2507.15772-b31b1b.svg)](https://arxiv.org/abs/2507.15772)
 
 # BRAPH 2 DiSTAP
