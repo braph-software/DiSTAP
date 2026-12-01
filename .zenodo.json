@@ -1,81 +1,42 @@
 {
+    "title": "BRAPH 2 DiSTAP: deep-learning analysis of Raman spectra for plant-stress studies",
     "creators": [
         {
+            "name": "Volpe, Giovanni",
             "orcid": "0000-0001-5057-1846",
-            "affiliation": "Gothenburg University",
-            "name": "Volpe, Giovanni"
+            "affiliation": "University of Gothenburg"
         },
         {
-            "orcid": "0000-0002-4604-2711",
-            "affiliation": "Karolinksa Institute",
-            "name": "Pereira, Joana"
-        }, 
+            "name": "Patil, Anoop",
+            "orcid": "0000-0002-9681-2868"
+        },
         {
-            "orcid": "0000-0002-5388-7712",
-            "affiliation": "Gothenburg University",
-            "name": "Gómez-Ruiz, Emiliano"
-        }, 
-        {
+            "name": "Tiunn, Io̍k-uí",
             "orcid": "0000-0001-9598-2278",
-            "affiliation": "Gothenburg University",
-            "name": "Chang, Yu-Wei"
-        }, 
-        {
-            "orcid": "0000-0001-7460-741X",
-            "affiliation": "Karolinksa Institute",
-            "name": "Canal-Garcia, Anna"
-        }, 
-        {
-            "orcid": "0000-0002-9844-4413",
-            "affiliation": "Karolinksa Institute",
-            "name": "Mijalkov, Mite"
-        }, 
-        {
-            "orcid": "0000-0003-2077-5252",
-            "affiliation": "Karolinksa Institute",
-            "name": "Véreb, Dániel"
-        },
-        {
-            "orcid": "0000-0002-3115-2977",
-            "affiliation": "Karolinksa Institute",
-            "name": "Westman, Eric"
-        },
-        {
-            "orcid": "0009-0009-3797-1162",
-            "affiliation": "Gothenburg University",
-            "name": "Zhao, Hang"
-        },
-        {
-            "orcid": "0000-0001-7756-630X",
-            "affiliation": "Karolinksa Institute",
-            "name": "Zufiria Gerbolés, Blanca"
-        },
-        {
-            "orcid": "0000-0002-2986-2734",
-            "affiliation": "Karolinksa Institute",
-            "name": "Sun, Jiawei"
+            "affiliation": "University of Gothenburg"
         }
     ],
-
-    "title": "BRAPH 2: Brain Analysis Using Graph Theory 2",
-
+    "description": "BRAPH 2 DiSTAP is a distribution of BRAPH 2 for analysing Raman spectra of plants under stress. It provides DIVA, a fully automated pipeline that uses a variational autoencoder on native Raman spectra, including the fluorescence background, to find and quantify the Raman peaks that change under stress. The number of training epochs is estimated by cross-validation. The distribution includes the data and example scripts that reproduce the light, shade-avoidance, high-temperature and bacterial stress studies of Patil et al., and a graphical user interface to apply the same workflow to new data.",
+    "keywords": [
+        "MATLAB",
+        "Deep Learning",
+        "Plant stress",
+        "Variational autoencoder",
+        "Raman spectroscopy"
+    ],
+    "upload_type": "software",
     "related_identifiers": [
         {
+            "scheme": "arxiv",
+            "identifier": "arXiv:2507.15772",
+            "relation": "isSupplementTo",
+            "resource_type": "publication-preprint"
+        },
+        {
             "scheme": "doi",
-            "identifier": "10.1371/journal.pone.0178798",
-            "relation": "isDocumentedBy",
+            "identifier": "10.1016/j.softx.2026.102791",
+            "relation": "isDerivedFrom",
             "resource_type": "publication-article"
         }
-    ],
-    
-    "description": "An object-oriented software that provides pipelines for conventional brain connectivity analysis as well as more advanced methods, including multilayer networks and deep learning methods." ,
-
-    "keywords": ["Brain", "Software", "Graph", "Multigraph", "Multiplex Graph", "MATLAB", "Neuroimaging", "Deep Learning"],
-
-    "upload_type": "software",
-
-    "communities": [
-        {"identifier": "www.braph.org"},
-        {"identifier": "https://github.com/softmatterlab/BRAPH-2-Matlab"}
     ]
 }
